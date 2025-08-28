@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Sistema de Reservas y Citas",
+    "slug": "sistema-reservas-citas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./public/placeholder-logo.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./public/placeholder-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sistema.reservascitas"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./public/placeholder-logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.sistema.reservascitas"
+    },
+    "web": {
+      "favicon": "./public/placeholder-logo.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-splash-screen",
+      "expo-status-bar"
+    ],
+    "scheme": "sistema-reservas-citas"
+  }
+}
